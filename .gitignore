@@ -50,3 +50,38 @@ temp/
 # Local
 .env
 output/
+
+# Android
+android.zip
+/local.properties
+*.apk
+
+# External projects
+DouyinGo-main/
+LivePhoto-master/
+MotionPhoto2-main/
+Via-master/
+XHS_Downloader_Android-main/
+douyin-downloader-rust-main/
+douyin_phaser-main/
+music-get-master/
+downkyi-1.6.1/
+super-downloader/
+douyin_app/
+
+# Build artifacts
+.buildozer/
+buildozer.spec
+buildozer.spec.bak
+DouyinParser.spec
+bin/
+
+# Go parser
+go/
+
+# Misc
+main.py
+extracted_meizu.mp4
+meizu_parts/
+motion.jpg
+reconstructed_meizu.mp4

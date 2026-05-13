@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">超级下载器</string>
+    <string name="tab_home">首页</string>
+    <string name="tab_history">历史</string>
+    <string name="tab_settings">设置</string>
+    <string name="input_hint">粘贴抖音分享链接到这里…</string>
+    <string name="btn_parse">解析视频</string>
+    <string name="btn_extract">提取文案</string>
+    <string name="btn_download_video">下载视频</string>
+    <string name="btn_copy">复制</string>
+    <string name="btn_save_markdown">保存 Markdown</string>
+    <string name="btn_clear">清除</string>
+    <string name="label_api_key">API Key</string>
+    <string name="label_video_title">视频标题</string>
+    <string name="label_video_id">视频 ID</string>
+    <string name="label_download_url">无水印下载链接</string>
+    <string name="label_transcript">文案内容</string>
+    <string name="label_char_count">字数</string>
+    <string name="step_parse">解析分享链接</string>
+    <string name="step_download">下载视频</string>
+    <string name="step_extract_audio">提取音频</string>
+    <string name="step_transcribe">识别语音</string>
+    <string name="msg_no_api_key">请先配置 API Key 才能提取文案</string>
+    <string name="msg_copied">已复制到剪贴板</string>
+    <string name="msg_parse_success">解析成功</string>
+    <string name="msg_download_complete">下载完成</string>
+    <string name="msg_transcript_complete">文案提取完成</string>
+    <string name="msg_no_history">暂无历史记录</string>
+    <string name="setting_api_key_title">硅基流动 API Key</string>
+    <string name="setting_api_key_desc">用于调用 SenseVoice 语音识别服务</string>
+    <string name="setting_model_title">识别模型</string>
+    <string name="setting_about_title">关于</string>
+    <string name="setting_about_desc">抖音无水印视频下载和 AI 语音文案提取工具\n版本 1.0.0</string>
+</resources>

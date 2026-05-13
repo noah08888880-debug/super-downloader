@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="douyin_red">#FE2C55</color>
+    <color name="douyin_red_dark">#E42545</color>
+    <color name="douyin_pink">#FF6B81</color>
+    <color name="background_light">#FFF5F5F5</color>
+    <color name="surface_light">#FFFFFFFF</color>
+    <color name="on_surface_light">#FF1A1A1A</color>
+    <color name="on_surface_variant_light">#FF666666</color>
+</resources>
