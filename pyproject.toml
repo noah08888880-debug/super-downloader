@@ -4,12 +4,12 @@ build-backend = "hatchling.build"
 
 [project]
 name = "douyin-mcp-server"
-version = "1.4.0"
-description = "MCP server for downloading Douyin videos and extracting text"
+version = "1.5.0"
+description = "Super Downloader - Douyin/Bilibili/Xiaohongshu video downloader with AI transcription"
 readme = "README.md"
-license = {text = "MIT"}
+license = {text = "Apache-2.0"}
 authors = [
-    {name = "yzfly", email = "yz.liu.me@gmail.com"}
+    {name = "noah08888880-debug"}
 ]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -30,12 +30,15 @@ dependencies = [
     "fastapi",
     "uvicorn",
     "jinja2",
+    "lxml",
+    "pyexiftool",
+    "pycryptodome>=3.23.0",
 ]
 
 [project.urls]
-Homepage = "https://github.com/yzfly/douyin-mcp-server"
-Repository = "https://github.com/yzfly/douyin-mcp-server"
-Issues = "https://github.com/yzfly/douyin-mcp-server/issues"
+Homepage = "https://github.com/noah08888880-debug/super-downloader"
+Repository = "https://github.com/noah08888880-debug/super-downloader"
+Issues = "https://github.com/noah08888880-debug/super-downloader/issues"
 
 [project.scripts]
 douyin-mcp-server = "douyin_mcp_server.server:main"
